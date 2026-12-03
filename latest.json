@@ -1,14 +1,19 @@
 {
   "version": "1.1.6",
   "notas": "Finanzas: nueva sección con Gastos recurrentes (renta, luz, internet, sueldos) — frecuencia diaria, semanal, quincenal o mensual, con histórico de pagos y generación de propuestas cuando toca pagar. Contabilidad: nuevo apartado con libro diario, libro mayor, estado de resultados y balance; los asientos se generan automáticamente al registrar ventas, compras, pagos de gastos y movimientos de caja, y el histórico se contabiliza al actualizar. Arreglos: al confirmar el cobro dos veces ya no se registra la venta duplicada en el corte de caja; las vistas (PV, reportes) ahora muestran los cambios hechos en otras secciones al volver a entrar; el calendario de reportes ya no corre un día hacia atrás; al elegir un usuario recordado el cursor queda solo en la contraseña; y los totales de ventas y compras se muestran redondeados a dos decimales sin descuadres.",
+  "windows": {
+    "url": "https://github.com/RicardoMunozXZ/mylittlepos-releases/releases/download/v1.1.6/MyLittlePOS-1.1.6-windows-x64.exe",
+    "sha256": "ff422b955130d1a868832082fb006fdf0c4a832d67238d69f746c39dcc21dfbb",
+    "arch": "x64"
+  },
   "macos": {
     "url": "https://github.com/RicardoMunozXZ/mylittlepos-releases/releases/download/v1.1.6/MyLittlePOS-1.1.6-macos-arm64.dmg",
     "sha256": "634674dfe44b4154b1ee0fc573357fe081820e3588bf543cb531fae0e5662b1d",
     "arch": "arm64"
   },
-  "windows": {
-    "url": "https://github.com/RicardoMunozXZ/mylittlepos-releases/releases/download/v1.1.6/MyLittlePOS-1.1.6-windows-x64.exe",
-    "sha256": "ff422b955130d1a868832082fb006fdf0c4a832d67238d69f746c39dcc21dfbb",
+  "linux": {
+    "url": "https://github.com/RicardoMunozXZ/mylittlepos-releases/releases/download/v1.1.6/MyLittlePOS-1.1.6-linux-x64.deb",
+    "sha256": "b5fbd96bcd71d1f59eeb7514d7c6db7fed3ec796915eefdee383752f29c930af",
     "arch": "x64"
   }
 }
