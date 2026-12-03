@@ -5,5 +5,10 @@
     "url": "https://github.com/RicardoMunozXZ/mylittlepos-releases/releases/download/v1.1.6/MyLittlePOS-1.1.6-macos-arm64.dmg",
     "sha256": "634674dfe44b4154b1ee0fc573357fe081820e3588bf543cb531fae0e5662b1d",
     "arch": "arm64"
+  },
+  "windows": {
+    "url": "https://github.com/RicardoMunozXZ/mylittlepos-releases/releases/download/v1.1.6/MyLittlePOS-1.1.6-windows-x64.exe",
+    "sha256": "ff422b955130d1a868832082fb006fdf0c4a832d67238d69f746c39dcc21dfbb",
+    "arch": "x64"
   }
 }
